@@ -1,4 +1,4 @@
-// Industry registration fees. Updated weekly by scripts/update-fees.mjs; safe to edit by hand.
+// Industry registration fees, checked by hand on organiser pages.
 // tiers: amount applies until "until" (inclusive); the last tier has no "until".
 // edition: the meeting year the prices belong to. If it is not the 2027 meeting, the prices are last year's, shown for reference.
 // kind: "industry" = a rate for company staff; "general" = no industry rate listed, so the closest general rate is shown.

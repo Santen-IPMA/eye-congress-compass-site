@@ -907,7 +907,7 @@
           <dt>Visibility</dt><dd>Starter rating of size and KOL density.</dd>
           <dt>Abstract window</dt><dd>Worked out from today's date: 5 if a confirmed deadline is still ahead, 4 if a call is expected, 2.5 if nothing is known, 1 if closed.</dd>
         </dl>
-        <p>Market and visibility ratings are opinions. Change them in <code>data/conferences.js</code> after the team agrees.</p>
+        <p>Market and visibility ratings are opinions. Change them in <code>conferences.js</code> after the team agrees.</p>
         <h2>HTA/HEOR/market access meetings</h2>
         <p>The switch at the top of Overview, Timeline, All meetings and Deadlines shows either eye congresses or HTA/HEOR/market access meetings. HTA meetings are scored on their own four factors, with their own weights (now HTA &amp; payer presence ${h.hta}, market ${h.market}, visibility ${h.visibility} and abstract window ${h.abstract}):</p>
         <dl class="def">
@@ -934,11 +934,11 @@
 
         <h2>Registration fees</h2>
         <p>Fees show the rate a pharma company employee pays for full, in-person attendance without a booth: the Industry, Corporate, Commercial or Trade delegate category. When a meeting has no such category, the standard non-member rate is shown and marked. If the ${D.year} prices are not out yet, last year's prices are shown with their year. Euro amounts are approximate (ECB rates of ${esc(fmtDay((FD.fx || {}).date || "2026-11-13", true))}).</p>
-        <p>Fees are checked by hand on the organisers' registration pages and kept in <code>web/data/fees.js</code>, with the date each one was last checked. Fees last reviewed ${esc(fmtDay(FD.lastRun || "2026-11-13", true))}.</p>
+        <p>Fees are checked by hand on the organisers' registration pages and kept in <code>fees.js</code>, with the date each one was last checked. Fees last reviewed ${esc(fmtDay(FD.lastRun || "2026-11-13", true))}.</p>
 
         <h2>Keeping it current</h2>
         <ol>
-          <li>Edit <code>data/conferences.js</code> on GitHub: update dates, set <code>status</code>, add the source link and today's date in <code>verified</code>.</li>
+          <li>Edit <code>conferences.js</code> on GitHub: update dates, set <code>status</code>, add the source link and today's date in <code>verified</code>.</li>
           <li>A weekly GitHub Action checks every link and lists entries not verified in 90 days.</li>
           <li>Picks, costs and weights stay in each person's browser unless the team Worker is connected.</li>
         </ol>
